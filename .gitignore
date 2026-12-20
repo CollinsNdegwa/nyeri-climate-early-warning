@@ -1,0 +1,12 @@
+﻿.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.tif
+*.tiff
+*.zip
+__pycache__/
+*.pyc
+# Guard against >100MB CSVs if copied later
+Nyeri_Monthly_Time_Series_1982_2025.csv
+Nyeri_Monthly_Master_Labeled.csv
