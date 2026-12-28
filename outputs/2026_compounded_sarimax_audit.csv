@@ -1,0 +1,4 @@
+"window","n_months","actual_mm","sarima_mm","sarimax_mm","sarima_acc_pct","sarimax_acc_pct","sarima_mae_mm","sarimax_mae_mm"
+"MAM (Mar-May)",3,527.1,554.1,567.3,94.86,92.36,90.7,89.9
+"OND avail (Oct-Nov)",2,223.7,336.9,336.9,49.39,49.39,56.6,56.6
+"All avail 2026 (Jan-Nov)",11,1071.2,1226.1,1279.5,85.54,80.56,59.6,63.6
