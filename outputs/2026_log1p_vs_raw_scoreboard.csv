@@ -1,0 +1,5 @@
+"model","jan_nov_vol_acc","mam_vol_acc","mae_mm","rmse_mm"
+"raw_sarima",85.54,94.86,59.6,71.3
+"log1p_sarima",79.54,75.85,67.7,89.1
+"raw_sarimax",80.56,92.36,63.6,73
+"log1p_sarimax",79.79,77.35,67,87.2

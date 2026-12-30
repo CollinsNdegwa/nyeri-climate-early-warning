@@ -10,3 +10,6 @@ __pycache__/
 # Guard against >100MB CSVs if copied later
 Nyeri_Monthly_Time_Series_1982_2025.csv
 Nyeri_Monthly_Master_Labeled.csv
+
+.ipynb_checkpoints/
+Untitled.ipynb
